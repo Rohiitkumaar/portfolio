@@ -1,0 +1,104 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 228 12% 8%;
+    --foreground: 220 20% 90%;
+
+    --card: 228 15% 12%;
+    --card-foreground: 220 20% 90%;
+
+    --popover: 228 15% 12%;
+    --popover-foreground: 220 20% 90%;
+
+    --primary: 230 80% 65%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 228 15% 18%;
+    --secondary-foreground: 220 20% 90%;
+
+    --muted: 228 12% 16%;
+    --muted-foreground: 220 10% 55%;
+
+    --accent: 170 70% 50%;
+    --accent-foreground: 228 12% 8%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 228 15% 20%;
+    --input: 228 15% 20%;
+    --ring: 230 80% 65%;
+
+    --radius: 0.75rem;
+
+    --nav-bg: 228 15% 10%;
+    --badge-bg: 228 15% 15%;
+    --badge-border: 228 15% 25%;
+    --highlight: 250 70% 65%;
+
+    --sidebar-background: 228 12% 8%;
+    --sidebar-foreground: 220 20% 90%;
+    --sidebar-primary: 230 80% 65%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 228 15% 18%;
+    --sidebar-accent-foreground: 220 20% 90%;
+    --sidebar-border: 228 15% 20%;
+    --sidebar-ring: 230 80% 65%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans;
+    font-family: 'Space Grotesk', sans-serif;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer utilities {
+  .text-gradient {
+    @apply bg-clip-text text-transparent;
+    background-image: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--accent)));
+  }
+
+  .nav-pill {
+    background: hsl(var(--nav-bg) / 0.8);
+    backdrop-filter: blur(20px);
+    border: 1px solid hsl(var(--border));
+  }
+
+  .tech-badge {
+    background: hsl(var(--badge-bg));
+    border: 1px solid hsl(var(--badge-border));
+  }
+
+  .card-glow {
+    background: hsl(var(--card));
+    border: 1px solid hsl(var(--border));
+    transition: border-color 0.3s, box-shadow 0.3s;
+  }
+
+  .card-glow:hover {
+    border-color: hsl(var(--primary) / 0.5);
+    box-shadow: 0 0 30px hsl(var(--primary) / 0.1);
+  }
+
+  .bg-grid {
+    background-image: 
+      linear-gradient(hsl(var(--border) / 0.3) 1px, transparent 1px),
+      linear-gradient(90deg, hsl(var(--border) / 0.3) 1px, transparent 1px);
+    background-size: 60px 60px;
+  }
+}

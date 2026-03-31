@@ -4,7 +4,7 @@ import aboutImg from "@/assets/about-illustration.jpg";
 const skills = [
   "HTML5", "CSS3", "JavaScript", "TypeScript", "Java",
   "React.js", "Redux", "TailwindCSS", "Node.js", "Express.js",
-  "MongoDB", "REST APIs", "Git", "GitHub", "AWS", "CI/CD",
+  "MongoDB", "REST APIs", "Git", "GitHub", "AWS", "CI/CD", "Socket.io", "PostgreSQL"
 ];
 
 const specializations = [
@@ -20,6 +20,8 @@ const specializations = [
   "AWS",
   "Competitive Programming",
   "Problem Solving",
+  "System Design", 
+  "Web Development"
 ];
 
 const AboutSection = () => {
@@ -44,11 +46,9 @@ const AboutSection = () => {
             viewport={{ once: false, amount: 0.3 }}
             transition={{ delay: 0.2 }}
           >
-            Hello, I'm a{" "}
-            <span className="text-accent font-semibold">
-              Competitive Coder & Full-Stack Web Developer (MERN & NextJs)
-            </span>
-            , with expertise in AWS cloud services and CI/CD practices, which enhances my ability to deliver high-performance solutions and streamline development processes.
+            I am a{" "} <span className="text-accent font-semibold">
+              Full-stack developer (MERN & NextJs)
+            </span> with expertise in {" "}<span className="text-accent font-semibold">JavaScript, React.js, Node.js, Next.js, TypeScript, and Tailwind CSS  </span> . I specialize in building dynamic and scalable web applications and have hands-on experience with both frontend and backend technologies, including MongoDB, PostgreSQL, and Prisma ORM for efficient database management. I am passionate about continuous learning and staying updated with the latest industry trends. With strong problem-solving skills and a focus on delivering high-quality solutions.
           </motion.p>
 
           <motion.div
@@ -80,10 +80,10 @@ const AboutSection = () => {
             </h3>
             <div className="space-y-2 text-foreground/80 text-sm sm:text-base">
               <p><span className="font-semibold text-accent">Currently:</span> Final Year Engineering Student</p>
-              <p><span className="font-semibold text-accent">Branch:</span> Computer Science Engineering (Software Engineering)</p>
-              <p><span className="font-semibold text-accent">University:</span> Centurion University</p>
-              <p><span className="font-semibold text-accent">Graduation Year:</span> 2025</p>
-              <p><span className="font-semibold text-accent">Address:</span> Vizianagaram, Andhra Pradesh, India</p>
+              <p><span className="font-semibold text-accent">Branch:</span> Masters in Computer Application (Software Engineering)</p>
+              <p><span className="font-semibold text-accent">University:</span> J.C. Bose University of Technology & Science</p>
+              <p><span className="font-semibold text-accent">Graduation Year:</span> 2027</p>
+              <p><span className="font-semibold text-accent">Address:</span> Sector 6, Faridabad, Haryana, India</p>
             </div>
           </motion.div>
 

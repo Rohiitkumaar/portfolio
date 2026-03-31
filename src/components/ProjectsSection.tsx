@@ -3,29 +3,30 @@ import { motion } from "framer-motion";
 
 const projects = [
   {
-    title: "TweetHub 🌐",
+    title: "LookHub 📺",
     description:
-      "TweetHub is a full-stack social media web application inspired by Twitter. It allows users to share thoughts, follow other users, and interact with posts.",
-    tags: ["React.js", "TailwindCSS", "Node.js", "Express.js", "MongoDB", "REST APIs", "Git"],
-    github: "#",
-    live: "#",
+      "LookHub is a React-based video streaming web application inspired by YouTube, designed to provide a smooth and engaging content browsing experience. It integrates the YouTube API to fetch and display videos dynamically, allowing users to watch content seamlessly.With a clean UI and responsive design, LookHub demonstrates strong frontend development skills, API integration, and modern web application practices.",
+    tags: ["React.js", "TailwindCSS", "Node.js", "Axios", "Firebase", "YouTube API", "Git"],
+    github: "https://github.com/Rohiitkumaar/Look-Hub",
+    live: "https://loookhub.netlify.app/",
   },
   {
-    title: "NexusChat 💬",
+    title: "Food Ordering Website 🛍️",
     description:
-      "NexusChat Application, a robust and scalable chat platform built using the MERN stack and powered by Socket.io for real-time communication.",
-    tags: ["React.js", "TailwindCSS", "Node.js", "Express.js", "MongoDB", "Socket.io", "Zustand"],
-    github: "#",
-    live: "#",
+      "FSbChaat is a full-stack food ordering web application where users can browse menus, manage carts, and place orders with customizable delivery details. It features authentication, reward points with free item redemption, real-time order handling, and persistent state management. it demonstrates efficient API integration and scalable application design.",
+    tags: ["React.js","TypeScript", "TailwindCSS", "Node.js", "Express.js", "MongoDB", "bcrypt", "Socket.io"],
+    github: "https://github.com/Rohiitkumaar/sbchaat-personal",
+    live: "https://sbchaat-personal.vercel.app/",
   },
   {
-    title: "EdgeStore 🛍️",
+    title: "Coshare 💬",
     description:
-      "EdgeStore is designed to provide a seamless shopping experience with features such as product browsing, user authentication, shopping cart management, and order processing.",
-    tags: ["React.js", "TailwindCSS", "Node.js", "Express.js", "MongoDB", "JWT"],
-    github: "#",
-    live: "#",
+      "CoShare is a lightweight code-sharing platform that allows users to instantly create shareable links for code snippets without requiring login. It features syntax highlighting and supports both individual and public snippet views, delivering a fast and minimal user experience.",
+    tags: ["TypeScript", "TailwindCSS", "Next.js", "PostgreSQL", "Prisma","Git"],
+    github: "https://github.com/Rohiitkumaar/coshare",
+    live: "https://coshhare.vercel.app/",
   },
+  
 ];
 
 const cardVariants = {
@@ -58,7 +59,7 @@ const ProjectsSection = () => {
           viewport={{ once: false, amount: 0.3 }}
           transition={{ delay: 0.2 }}
         >
-          Explore the Creative and Technical Projects I've Crafted.
+          Explore the small selection of Creative and Technical Projects I've Crafted.
         </motion.p>
 
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
@@ -71,7 +72,10 @@ const ProjectsSection = () => {
               initial="hidden"
               whileInView="visible"
               viewport={{ once: false, amount: 0.3 }}
-              whileHover={{ y: -8, boxShadow: "0 0 40px hsl(230 80% 65% / 0.15)" }}
+              whileHover={{
+                y: -8,
+                boxShadow: "0 0 40px hsl(230 80% 65% / 0.15)",
+              }}
             >
               <h3 className="text-xl font-bold mb-4 group-hover:text-primary transition-colors duration-300">
                 {project.title}
@@ -79,7 +83,10 @@ const ProjectsSection = () => {
 
               <div className="flex flex-wrap gap-2 mb-4">
                 {project.tags.map((tag) => (
-                  <span key={tag} className="tech-badge px-3 py-1 rounded-full text-xs font-medium text-foreground/70 hover:bg-primary hover:text-primary-foreground hover:border-primary transition-all duration-300 cursor-default">
+                  <span
+                    key={tag}
+                    className="tech-badge px-3 py-1 rounded-full text-xs font-medium text-foreground/70 hover:bg-primary hover:text-primary-foreground hover:border-primary transition-all duration-300 cursor-default"
+                  >
                     {tag}
                   </span>
                 ))}
@@ -90,10 +97,16 @@ const ProjectsSection = () => {
               </p>
 
               <div className="flex justify-between items-center pt-4 border-t border-border">
-                <a href={project.github} className="flex items-center gap-2 text-sm text-foreground/70 hover:text-foreground transition-colors">
+                <a
+                  href={project.github}
+                  className="flex items-center gap-2 text-sm text-foreground/70 hover:text-foreground transition-colors"
+                >
                   <Github size={16} /> GitHub →
                 </a>
-                <a href={project.live} className="flex items-center gap-2 text-sm bg-secondary px-4 py-2 rounded-lg hover:bg-secondary/80 transition-colors">
+                <a
+                  href={project.live}
+                  className="flex items-center gap-2 text-sm bg-secondary px-4 py-2 rounded-lg hover:bg-secondary/80 transition-colors"
+                >
                   <ExternalLink size={14} /> Live
                 </a>
               </div>

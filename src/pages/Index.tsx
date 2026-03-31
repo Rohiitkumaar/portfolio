@@ -20,7 +20,7 @@ const Index = () => {
       <ContactSection />
 
       {/* Space illustration above footer */}
-      <motion.div
+      {/* <motion.div
         className="flex justify-center px-6 py-16"
         initial={{ opacity: 0, scale: 0.85, rotate: -2 }}
         whileInView={{ opacity: 1, scale: 1, rotate: 0 }}
@@ -35,6 +35,35 @@ const Index = () => {
           animate={{ y: [0, -10, 0] }}
           transition={{ repeat: Infinity, duration: 4, ease: "easeInOut" }}
         />
+      </motion.div> */}
+
+      {/* Header Image with Animation */}
+      <motion.div
+        className="flex justify-center px-6 pb-24 overflow-visible"
+        initial={{ opacity: 0, scale: 0.3, y: 50 }}
+        whileInView={{ opacity: 1, scale: 1, y: 0 }}
+        viewport={{ once: false, amount: 0.3 }}
+        transition={{ duration: 1.2, type: "spring", bounce: 0.5 }}
+      >
+        <motion.div
+          animate={{ 
+            y: [-10, 10, -10],
+            rotateZ: [-1, 1, -1],
+          }}
+          transition={{ 
+            repeat: Infinity, 
+            duration: 12, 
+            ease: "easeInOut" 
+          }}
+          style={{ willChange: "transform" }}
+        >
+          <img
+            src="/header-img.svg"
+            alt="Header Img"
+            className="max-w-lg w-full drop-shadow-[0_0_30px_rgba(124,58,237,0.3)] filter"
+            loading="lazy"
+          />
+        </motion.div>
       </motion.div>
 
       <footer className="py-8 text-center text-muted-foreground text-sm border-t border-border">

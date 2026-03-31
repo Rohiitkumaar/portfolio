@@ -2,6 +2,7 @@ import { Mail, Github, Linkedin } from "lucide-react";
 import { motion } from "framer-motion";
 import { useState } from "react";
 import emailjs from "emailjs-com";
+import { toast } from "sonner";
 
 const ContactSection = () => {
   const [form, setForm] = useState({ name: "", email: "", phone: "", message: "" });
@@ -27,13 +28,13 @@ const ContactSection = () => {
       )
       .then(
         () => {
-          alert("Message sent successfully!");
+          toast.success("Message sent successfully!");
           setForm({ name: "", email: "", phone: "", message: "" });
         },
         (error) => {
           console.error(error);
-          alert("Failed to send message.");
-        },
+          toast.error("Failed to send message.");
+        }
       );
   };
 

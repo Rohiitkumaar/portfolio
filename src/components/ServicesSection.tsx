@@ -14,12 +14,12 @@ const services = [
     description: "Developing robust, scalable server-side logic for a wide range of web applications.",
     emoji: "📡",
   },
-  {
-    icon: Smartphone,
-    title: "App Development",
-    description: "Building cross-platform mobile applications with modern frameworks and tools.",
-    emoji: "📱",
-  },
+  // {
+  //   icon: Smartphone,
+  //   title: "App Development",
+  //   description: "Building cross-platform mobile applications with modern frameworks and tools.",
+  //   emoji: "📱",
+  // },
   {
     icon: Database,
     title: "Database Management",
@@ -52,7 +52,7 @@ const ServicesSection = () => {
           🚀 <span className="text-gradient">Services</span> 🦄
         </motion.h2>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 max-w-4xl mx-auto">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto">
           {services.map((service, i) => (
             <motion.div
               key={service.title}
